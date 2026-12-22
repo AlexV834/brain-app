@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brain: privacy policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.6 system-ui, sans-serif; max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
+  h1 { line-height: 1.2; } h2 { margin-top: 2rem; font-size: 1.25rem; } li { margin: .35rem 0; }
+</style>
+</head>
+<body>
+<p><a href="index.html">Brain</a></p>
+<h1>Privacy policy</h1>
+<p>Last updated: 22 December 2026</p>
+<p>Brain is a personal program with one user, its developer. It uses YouTube API Services.
+Google's handling of data is described in the <a href="https://www.google.com/policies/privacy">Google Privacy Policy</a>.</p>
+
+<h2>What it reads</h2>
+<ul>
+  <li>Liked music, disliked music, and the titles and tracks of the user's own playlists, through YouTube API Services.</li>
+  <li>Listening history from ListenBrainz and, if the user sets it up, from YouTube Music.</li>
+</ul>
+
+<h2>What it stores</h2>
+<p>Everything is stored only on the user's own computer:</p>
+<ul>
+  <li>video ID, artist, title and date of liked, disliked, played and recommended songs;</li>
+  <li>the access token issued by Google, in a file only the user's account can read.</li>
+</ul>
+<p>Brain has no server, sets no cookies on other people's devices, and shows no ads.</p>
+
+<h2>How it uses and shares data</h2>
+<p>The data is used only to choose songs for the user's playlist. To do that, Brain sends:</p>
+<ul>
+  <li>artist names and song titles to Last.fm, to find similar music;</li>
+  <li>recording IDs and the user's ListenBrainz name to ListenBrainz, for the same purpose;</li>
+  <li>song names and video IDs to YouTube Music search and radio;</li>
+  <li>names of favourite artists and a list of candidate songs to a language model through OpenRouter, to order the playlist.</li>
+</ul>
+<p>These requests do not include the user's Google account name, email address or Google access token. The services may keep
+requests under their own policies. Data is not sold or used for advertising.</p>
+
+<h2>How long data is kept</h2>
+<p>Likes and dislikes are read again from YouTube every day. A song that is no longer among them is deleted from
+the local database within 30 days.</p>
+
+<h2>Deleting data and revoking access</h2>
+<ul>
+  <li>Delete Brain's folder on the computer to delete all stored data.</li>
+  <li>Revoke access at any time on
+  <a href="https://security.google.com/settings/security/permissions">Google's security settings page</a>.
+  Then delete Brain's folder too: data received through YouTube API Services must not be kept longer than 7 days after that.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Questions or complaints about privacy: <a href="https://github.com/AlexV834/brain-app/issues">GitHub Issues</a>.</p>
+</body>
+</html>
